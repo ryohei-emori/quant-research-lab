@@ -6,3 +6,7 @@ train.csv
 # ignore python project files
 __pycache__/
 .ipynb_checkpoints/
+
+# ignore models
+models/
+notebooks/models/
