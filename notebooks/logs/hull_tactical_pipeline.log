@@ -1,0 +1,216 @@
+2025-11-02 23:47:20,213 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-02 23:47:20,218 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-02 23:47:20,219 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-02 23:55:31,335 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-02 23:55:31,340 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-02 23:55:31,342 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-02 23:59:36,506 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-02 23:59:36,511 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-02 23:59:36,514 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:17:22,548 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:17:22,551 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:17:22,552 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:18:35,348 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 02:21:49,349 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:21:49,367 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:21:49,368 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:21:54,630 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:21:54,634 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: 'DataFrame' object has no attribute 'copy'
+2025-11-03 02:23:46,649 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:23:46,655 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: 'DataFrame' object has no attribute 'copy'
+2025-11-03 02:23:59,425 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:23:59,426 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:23:59,427 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:24:03,141 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:24:03,148 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:24:03,150 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: No models were successfully created
+2025-11-03 02:24:16,770 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:24:16,775 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:24:16,776 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:24:19,177 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:24:19,183 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:24:19,185 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: No models were successfully created
+2025-11-03 02:26:45,554 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:26:45,567 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:26:45,570 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: No models were successfully created
+2025-11-03 02:26:53,060 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:26:53,065 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:26:53,066 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:26:56,167 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:26:56,173 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:26:56,175 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: No models were successfully created
+2025-11-03 02:27:14,652 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:27:14,656 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:27:14,658 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:27:18,296 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:27:18,300 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:27:22,542 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:30:04,758 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:30:04,787 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:30:09,474 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:30:25,075 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:30:25,078 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:30:25,080 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:30:28,271 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:30:28,276 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:30:32,812 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:30:58,245 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:30:58,247 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:30:58,249 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:31:01,284 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:31:01,289 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:31:05,432 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:32:33,540 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:32:33,542 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:32:33,544 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:32:36,654 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:32:36,658 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:32:40,942 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:32:55,150 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:32:55,154 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:32:55,156 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:32:57,526 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:32:57,531 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:33:01,775 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:35:01,914 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:35:01,927 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:35:06,150 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:35:20,309 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:35:20,314 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:35:20,315 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:35:21,921 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:35:21,926 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:35:26,193 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: index 3 is out of bounds for axis 0 with size 3
+2025-11-03 02:36:38,059 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:36:38,063 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:36:38,064 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:36:42,009 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:36:42,015 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:36:43,291 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:38:26,070 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:38:26,072 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:38:26,074 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:38:28,494 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:38:28,499 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:38:29,696 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:38:44,888 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:38:44,891 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:38:44,892 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:38:47,428 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:38:47,436 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:38:48,911 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:39:47,614 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:39:47,620 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:39:47,621 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:39:49,318 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:39:49,323 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:39:50,492 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:40:09,645 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:40:09,648 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:40:09,649 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:40:12,372 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:40:12,379 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:40:13,545 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:41:12,495 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:41:12,498 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:41:12,500 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:41:15,109 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:41:15,113 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:41:16,304 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:42:18,606 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:42:18,609 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:42:18,611 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:42:20,169 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:42:20,174 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:42:21,393 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Ensemble model training failed: Ensemble fitting failed: All models failed cross-validation
+2025-11-03 02:43:41,698 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:43:41,702 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:43:41,702 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:43:45,246 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:43:45,251 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:43:46,450 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:45:35,276 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:45:35,283 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:45:35,284 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:45:36,905 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:45:36,911 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:45:38,178 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:45:49,548 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:45:49,550 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:45:49,552 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:45:50,499 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:45:50,501 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:45:51,671 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:46:37,459 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:46:37,461 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:46:37,462 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:46:39,777 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:46:39,783 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:46:41,346 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:50:24,446 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:50:24,450 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:50:24,455 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:50:30,093 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:50:30,098 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:50:30,866 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:51:14,136 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 02:57:23,536 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:57:23,544 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:57:23,547 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:57:25,172 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:57:25,175 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:57:26,087 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 02:57:52,337 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 02:59:09,403 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 02:59:09,418 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 02:59:09,420 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 02:59:12,683 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 02:59:12,685 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 02:59:13,612 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 03:00:02,221 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 03:06:47,345 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 03:06:47,380 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 03:06:47,381 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 03:06:53,260 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 03:06:53,263 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 03:06:54,182 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 03:09:06,932 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 03:09:06,937 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 03:09:06,939 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 03:09:10,007 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 03:09:10,012 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 03:09:10,854 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 03:10:12,995 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 03:12:01,195 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 03:12:01,198 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 03:12:01,200 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 03:12:06,411 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 03:12:06,415 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 03:12:07,207 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 03:12:16,229 - hull_tactical_pipeline - INFO - _log_with_context:176 - Saved ensemble model (contains all individual models)
+2025-11-03 03:12:16,232 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/plugin_trained
+2025-11-03 03:20:17,318 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 03:20:17,321 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 03:20:17,322 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-11-03 03:20:19,556 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-11-03 03:20:19,560 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-11-03 03:20:20,316 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-11-03 03:20:25,055 - hull_tactical_pipeline - INFO - _log_with_context:176 - Saved ensemble model (contains all individual models)
+2025-11-03 03:20:25,058 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/experiments/train_20251103_032025
+2025-11-03 03:22:57,423 - hull_tactical_pipeline - INFO - _log_with_context:176 - Saved ensemble model (contains all individual models)
+2025-11-03 03:22:57,426 - hull_tactical_pipeline - INFO - _log_with_context:176 - Pipeline state saved to ../models/experiments/train_20251103_032257
+2025-11-03 03:33:12,503 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-03 03:33:12,509 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-03 03:33:12,510 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-12-04 20:33:53,023 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Legacy)
+2025-12-04 20:33:53,044 - hull_tactical_pipeline - INFO - _log_with_context:176 - Legacy components initialized
+2025-12-04 20:33:53,045 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-12-04 20:34:04,338 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-12-04 20:34:04,357 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-12-04 20:34:39,149 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models
+2025-12-04 20:53:50,063 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Legacy)
+2025-12-04 20:53:50,070 - hull_tactical_pipeline - INFO - _log_with_context:176 - Legacy components initialized
+2025-12-04 20:53:50,073 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully
+2025-12-04 20:53:50,662 - hull_tactical_pipeline - INFO - _log_with_context:176 - Training ensemble model
+2025-12-04 20:53:50,699 - hull_tactical_pipeline - INFO - _log_with_context:176 - Creating ensemble with 3 algorithms using weighted_average strategy
+2025-12-04 20:54:25,174 - hull_tactical_pipeline - INFO - _log_with_context:176 - Ensemble model trained successfully with 3 models

@@ -1,0 +1,5 @@
+2025-11-02 23:09:42,577 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-02 23:09:42,582 - hull_tactical_pipeline - ERROR - _log_with_context:176 - Failed to initialize components: ModelEnsemble.__init__() got an unexpected keyword argument 'enabled'
+2025-11-02 23:10:09,307 - hull_tactical_pipeline - INFO - _log_with_context:176 - Hull Tactical Pipeline initialized (Plugin-based)
+2025-11-02 23:10:09,310 - hull_tactical_pipeline - INFO - _log_with_context:176 - Plugin-based components initialized
+2025-11-02 23:10:09,311 - hull_tactical_pipeline - INFO - _log_with_context:176 - All pipeline components initialized successfully

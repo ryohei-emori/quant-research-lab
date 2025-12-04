@@ -1,0 +1,65 @@
+{
+  "pipeline_version": "plugin_v2",
+  "data": {
+    "feature_store_path": "data/features",
+    "model_store_path": "models",
+    "results_path": "results",
+    "timestamp_column": "timestamp",
+    "forward_returns_column": "forward_returns",
+    "risk_free_rate_column": "risk_free_rate"
+  },
+  "feature_engineering": {
+    "transformations": ["returns", "volatility", "momentum", "technical"],
+    "feature_store_path": "data/features",
+    "metadata_path": "data/features/metadata",
+    "version": "v1",
+    "format": "parquet"
+  },
+  "prediction_model": {
+    "algorithm": "random_forest",
+    "algorithm_params": {
+      "n_estimators": 100,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "scaler_type": "standard",
+    "imputer_type": "simple",
+    "handle_missing": true,
+    "cross_validation_folds": 5
+  },
+  "ensemble_model": {
+    "enabled": true,
+    "algorithms": ["random_forest", "xgboost", "lightgbm"],
+    "strategy": "weighted_average",
+    "meta_model_algorithm": "ridge",
+    "cv_folds": 5,
+    "min_models": 2,
+    "max_models": 5
+  },
+  "leverage_optimizer": {
+    "optimization_method": "sharpe_ratio",
+    "risk_aversion": 1.0,
+    "max_leverage": 2.0,
+    "min_leverage": 0.0,
+    "transaction_cost": 0.001
+  },
+  "scorer": {
+    "type": "sharpe",
+    "volatility_threshold": 1.2,
+    "volatility_penalty_factor": 0.1,
+    "return_penalty_factor": 0.05,
+    "annualization_factor": 252.0
+  },
+  "backtester": {
+    "initial_lookback": 252,
+    "rebalance_frequency": 1,
+    "transaction_cost": 0.001,
+    "slippage": 0.0005,
+    "min_history_length": 50
+  },
+  "logging": {
+    "level": "INFO",
+    "directory": "logs",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scorer_results": {
+    "sharpe": {
+      "final_score": -1.9890669047468095,
+      "sharpe_ratio": -1.9890669047468095,
+      "total_return": -0.002466100675764693,
+      "volatility": 0.010064152157602521,
+      "max_drawdown": -0.08982734355153504
+    },
+    "calmar": {
+      "final_score": -0.0007679223851441553,
+      "calmar_ratio": -0.0007679223851441553,
+      "annualized_return": -6.898042791125825e-05,
+      "max_drawdown": -0.08982734355153504,
+      "total_return": -0.002466100675764693
+    },
+    "sortino": {
+      "final_score": -2.380833361120087,
+      "sortino_ratio": -2.380833361120087,
+      "annualized_return": -0.02001827198102337,
+      "downside_deviation": 0.008408094538630614,
+      "total_return": -0.002466100675764693
+    }
+  },
+  "basic_stats": {
+    "total_return_strategy": -0.002466100675764693,
+    "total_return_market": 41.647754655595996,
+    "mean_position": 0.024912718597089812
+  }
+}

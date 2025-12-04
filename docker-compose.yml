@@ -1,0 +1,62 @@
+services:
+  # Development environment with Jupyter Lab
+  dev:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.dev
+    container_name: hull_tactical_dev
+    volumes:
+      - .:/workspace
+      - ./data:/workspace/data
+      - ./models:/workspace/models
+      - ./src:/workspace/src
+      - ./notebooks:/workspace/notebooks
+    ports:
+      - "8888:8888"
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - PYTHONPATH=/workspace/src
+    networks:
+      - hull_tactical_network
+    restart: unless-stopped
+
+  # Production environment for Kaggle submission
+  prod:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.prod
+    container_name: hull_tactical_prod
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models:ro
+    environment:
+      - KAGGLE_IS_COMPETITION_RERUN=1
+      - PYTHONPATH=/app/src
+    networks:
+      - hull_tactical_network
+    profiles:
+      - production
+
+  # Optional: Database for experiment tracking (can be enabled later)
+  # postgres:
+  #   image: postgres:15-alpine
+  #   container_name: hull_tactical_db
+  #   environment:
+  #     POSTGRES_DB: hull_tactical
+  #     POSTGRES_USER: hull_user
+  #     POSTGRES_PASSWORD: hull_password
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   ports:
+  #     - "5432:5432"
+  #   networks:
+  #     - hull_tactical_network
+  #   profiles:
+  #     - database
+
+networks:
+  hull_tactical_network:
+    driver: bridge
+
+# volumes:
+#   postgres_data:

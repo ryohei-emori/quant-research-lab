@@ -1,0 +1,26 @@
+{
+  "pipeline_version": "plugin_v2",
+  "leverage_optimizer": {
+    "optimization_method": "kelly",
+    "risk_aversion": 1.0,
+    "max_leverage": 2.0
+  },
+  "feature_engineering": {
+    "transformations": [
+      "returns",
+      "volatility"
+    ]
+  },
+  "ensemble_model": {
+    "enabled": true,
+    "strategy": "weighted_average",
+    "algorithms": [
+      "random_forest",
+      "xgboost",
+      "lightgbm"
+    ]
+  },
+  "scorer": {
+    "type": "calmar"
+  }
+}
